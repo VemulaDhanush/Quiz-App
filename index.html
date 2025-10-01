@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+<div class="container">
+    <h1>Quiz App</h1>
+
+    <div id="register-screen">
+        <input type="text" id="username" placeholder="Enter your name"><br><br>
+        <select id="user-type">
+            <option value="">Select User Type</option>
+            <option value="school">School Student</option>
+            <option value="college">College Student</option>
+            <option value="professional">Professional</option>
+        </select><br><br>
+        <button id="register-btn">Start</button>
+    </div>
+
+    <div id="quiz-selection-screen" style="display:none;">
+        <h2>Select Quiz Category:</h2>
+        <div id="quiz-options"></div>
+    </div>
+
+    <div id="quiz-screen" style="display:none;">
+        <div style="display:flex;justify-content:space-between;margin-bottom:15px;">
+            <span id="question-counter">Question 1 of 10</span>
+            <span id="timer">300s</span>
+        </div>
+        <div id="question-text"></div>
+        <ul id="options-list"></ul>
+        <div id="feedback-message"></div>
+        <button id="next-btn">Next Question</button>
+    </div>
+
+    <div id="results-screen" style="display:none;">
+        <h2>Quiz Complete!</h2>
+        <p id="greeting"></p>
+        <p>Your Final Score:</p>
+        <p id="final-score"></p>
+        <button id="restart-btn">Restart Quiz</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
